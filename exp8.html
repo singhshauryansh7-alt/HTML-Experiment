@@ -1,63 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Navigation Bar</title>
+    <title> creating forms</title>
     <style>
-        .container {
-            border: 1px solid black;
-            padding: 2px;
-            width: 90%;
-            margin: 20px auto;
-            font-family: "Times New Roman", Times, serif;
+    .container{
+        display: flex;
+        border: 5px solid black;
+         justify-content:space-around;
+        align-items:center;
+        height:100vh;
+            
+
         }
-        .header {
-            background-color: #d3d3d3;
-            text-align: center;
-            padding: 12px 0;
-            margin-bottom: 10px;
-            font-size: 16px;
+        .avtar{
+            height:5rem;
+            width:5 rem;
+            min-width: 5rem;
+            border-radius: 50%;
+            background-color:blue;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
         }
-        .highlight {
-            color: red;
-        }
-        .nav-row {
-            margin: 8px 5px;
-        }
-        .nav-row a {
-            text-decoration: none;
-            color: black;
-            padding: 6px 8px;
-            margin-right: 4px;
-            display: inline-block;
-            font-size: 14px;
-        }
-        .blue-nav a {
-            background-color: #add8e6;
-        }
-        .green-nav a {
-            background-color: #90ee90;
+        .card{
+            border:2px solid black;
+            display:flex;
+             justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            padding:1rem;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            My <span class="highlight">Website</span> Navigation
+    <main class="container">
+    <div class="card">
+        <div class="avtar">
+            JK
         </div>
-        <div class="nav-row blue-nav">
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Services</a>
-            <a href="#">Contact</a>
-        </div>
-        <div class="nav-row green-nav">
-            <a href="#">Dashboard</a>
-            <a href="#">Profile</a>
-            <a href="#">Messages</a>
-            <a href="#">Logout</a>
-        </div>
+        <h2>Jeet Kumar</h2>
+        <p> B.tech CSE</p>
+        <p> Roll no-565165512</p>
+         <p> Year-1st year</p>
     </div>
+     <div class="card">
+        <div class="avtar">
+            MK
+        </div>
+        <h2>Mukesh</h2>
+        <p> B.tech CSE</p>
+        <p> Roll no-56511285</p>
+    <p> Year-1st year</p>
+    </div>
+     <div class="card">
+        <div class="avtar">
+            DK
+        </div>
+        <h2>Deepak Kumar</h2>
+        <p> B.tech CSE</p>
+        <p>Roll no-5651651</p>
+        <p> Year-1st year</p>
+    </div>
+</main>
 <b> NAME : SHAURYANSH SINGH</b><br>
  <b> ADM NO : 2026B15310221</b><br>
 <b> SECTION : AIML 5 </b>
